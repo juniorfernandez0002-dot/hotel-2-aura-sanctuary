@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-sand: #F5F2EB;
+    --color-travertine: #EAE5D9;
+    --color-dune: #D8CFBC;
+    --color-dark: #121316;
+    --color-charcoal: #1C1D21;
+    --color-bronze: #B87333;
+    --color-terracotta: #A6634B;
+  }
+
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-dark);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Custom Selection */
+  ::selection {
+    background-color: #121316;
+    color: #F5F2EB;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+/* Fine hairline rules */
+.border-hairline {
+  border-width: 0.5px;
+}
+
+/* Subtle architectural grain */
+.bg-grain {
+  background-image: radial-gradient(rgba(18, 19, 22, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Hide scrollbar for clean editorial lookbooks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Remove default black calendar icon from native date inputs and ensure dark theme */
+input[type="date"] {
+  color-scheme: dark;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}

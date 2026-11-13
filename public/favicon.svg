@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Ultra-Minimalist Architectural AURA Badge -->
+  <rect width="64" height="64" rx="16" fill="#121316" />
+  <!-- Elegant Geometric Arch & Monogram in Warm Brushed Bronze -->
+  <circle cx="32" cy="32" r="22" stroke="#D8CFBC" stroke-width="1.2" stroke-opacity="0.3" />
+  <path d="M22 44V26C22 20.4772 26.4772 16 32 16C37.5228 16 42 20.4772 42 26V44" stroke="#D8CFBC" stroke-width="2" stroke-linecap="round" />
+  <line x1="22" y1="36" x2="42" y2="36" stroke="#B87333" stroke-width="1.5" />
+  <circle cx="32" cy="24" r="2.5" fill="#B87333" />
+</svg>
